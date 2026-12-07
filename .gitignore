@@ -1,0 +1,32 @@
+# dependencies
+node_modules/
+
+# Expo / build output
+.expo/
+dist/
+web-build/
+android/
+ios/
+*.apk
+*.aab
+
+# laptop database and script outputs (npm run seed / test-run)
+data/*.db
+data/full-backup.json
+data/workouts.csv
+
+# unreviewed alias drafts
+data/i18n/drafts/
+
+# local env and editor files
+.env
+.env.*
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# signing keys
+*.jks
+*.keystore
+credentials.json

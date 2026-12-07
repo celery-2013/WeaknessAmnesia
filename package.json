@@ -1,0 +1,53 @@
+{
+  "name": "workout-tracker",
+  "version": "0.1.0",
+  "description": "Local-first workout tracker",
+  "private": true,
+  "main": "expo/AppEntry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "seed": "tsx scripts/seed.ts",
+    "test-run": "tsx scripts/test-run.ts",
+    "test-stats": "tsx scripts/test-stats.ts",
+    "build-seed": "tsx scripts/build-seed.ts",
+    "test-features": "tsx scripts/test-features.ts",
+    "i18n-status": "tsx scripts/i18n-status.ts",
+    "i18n-stamp": "tsx scripts/i18n-stamp.ts",
+    "test-i18n": "tsx scripts/test-i18n.ts",
+    "test-restore": "tsx scripts/test-restore.ts",
+    "test": "npm run -s test-stats && npm run -s test-features && npm run -s test-i18n && npm run -s test-restore"
+  },
+  "dependencies": {
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-navigation/bottom-tabs": "^7.3.1",
+    "@react-navigation/native": "^7.1.1",
+    "@react-navigation/native-stack": "^7.3.1",
+    "expo": "~54.0.36",
+    "expo-document-picker": "~14.0.0",
+    "expo-file-system": "~19.0.0",
+    "expo-localization": "~17.0.9",
+    "expo-notifications": "~0.32.17",
+    "expo-sharing": "~14.0.0",
+    "expo-sqlite": "~16.0.10",
+    "expo-status-bar": "~3.0.9",
+    "lucide-react-native": "^0.460.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-body-highlighter": "^3.2.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "15.12.1",
+    "react-native-web": "^0.21.0",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~19.1.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.3.3"
+  }
+}

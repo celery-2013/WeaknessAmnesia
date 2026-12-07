@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "WeaknessAmnesia",
+    "slug": "weaknessamnesia",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "weaknessamnesia",
+    "platforms": [
+      "android",
+      "web"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#000957"
+      },
+      "package": "app.weaknessamnesia",
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "b707b972-341c-4507-9594-69ae74a377c8"
+      }
+    },
+    "owner": "celery-2013"
+  }
+}

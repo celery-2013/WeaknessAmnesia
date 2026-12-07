@@ -1,0 +1,2752 @@
+{
+  "exportVersion": 1,
+  "exportedAt": "2025-11-28T21:05:00.000Z",
+  "appName": "WorkoutTracker",
+  "type": "full_backup",
+  "data": {
+    "settings": {
+      "user": {
+        "name": "",
+        "gender": "unspecified",
+        "bodyweightKg": 68.5,
+        "preferredUnit": "kg"
+      },
+      "restTimer": {
+        "defaultWarmupSeconds": 60,
+        "defaultWorkingSeconds": 150,
+        "defaultDropSeconds": 30,
+        "vibration": true,
+        "sound": true
+      },
+      "display": {
+        "carouselItems": 10,
+        "heatmapDefaultDays": 30
+      },
+      "stats": {
+        "countWarmupSets": true,
+        "countBodyweightVolume": false
+      },
+      "workoutPrefs": {
+        "prefillLastSession": true,
+        "prLookback": "6m",
+        "prSinceDate": null
+      },
+      "language": "es-419"
+    },
+    "muscles": [
+      {
+        "id": "abs",
+        "name": "Abs",
+        "region": "core",
+        "muscles": [
+          {
+            "id": "abs",
+            "name": "Abs",
+            "muscleGroupId": "abs"
+          },
+          {
+            "id": "obliques",
+            "name": "Obliques",
+            "muscleGroupId": "abs"
+          }
+        ]
+      },
+      {
+        "id": "back",
+        "name": "Back",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "lats",
+            "name": "Lats",
+            "muscleGroupId": "back"
+          },
+          {
+            "id": "lower-back",
+            "name": "Lower Back",
+            "muscleGroupId": "back"
+          },
+          {
+            "id": "trapezius",
+            "name": "Trapezius",
+            "muscleGroupId": "back"
+          }
+        ]
+      },
+      {
+        "id": "biceps",
+        "name": "Biceps",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "biceps",
+            "name": "Biceps",
+            "muscleGroupId": "biceps"
+          }
+        ]
+      },
+      {
+        "id": "chest",
+        "name": "Chest",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "chest",
+            "name": "Chest",
+            "muscleGroupId": "chest"
+          }
+        ]
+      },
+      {
+        "id": "forearms",
+        "name": "Forearms",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "forearm-extensors",
+            "name": "Forearm Extensors",
+            "muscleGroupId": "forearms"
+          },
+          {
+            "id": "forearm-flexors",
+            "name": "Forearm Flexors",
+            "muscleGroupId": "forearms"
+          }
+        ]
+      },
+      {
+        "id": "glutes",
+        "name": "Glutes",
+        "region": "lower",
+        "muscles": [
+          {
+            "id": "abductors",
+            "name": "Abductors",
+            "muscleGroupId": "glutes"
+          },
+          {
+            "id": "glutes",
+            "name": "Glutes",
+            "muscleGroupId": "glutes"
+          }
+        ]
+      },
+      {
+        "id": "hip-flexor",
+        "name": "Hip flexor",
+        "region": "lower",
+        "muscles": [
+          {
+            "id": "hip-flexor",
+            "name": "Hip Flexor",
+            "muscleGroupId": "hip-flexor"
+          }
+        ]
+      },
+      {
+        "id": "lower-legs",
+        "name": "Lower legs",
+        "region": "lower",
+        "muscles": [
+          {
+            "id": "calves",
+            "name": "Calves",
+            "muscleGroupId": "lower-legs"
+          },
+          {
+            "id": "tibialis-anterior",
+            "name": "Tibialis anterior",
+            "muscleGroupId": "lower-legs"
+          }
+        ]
+      },
+      {
+        "id": "neck",
+        "name": "Neck",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "neck",
+            "name": "Neck",
+            "muscleGroupId": "neck"
+          }
+        ]
+      },
+      {
+        "id": "posterior-thighs",
+        "name": "Posterior thighs",
+        "region": "lower",
+        "muscles": [
+          {
+            "id": "adductors",
+            "name": "Adductors",
+            "muscleGroupId": "posterior-thighs"
+          },
+          {
+            "id": "hamstrings",
+            "name": "Hamstrings",
+            "muscleGroupId": "posterior-thighs"
+          }
+        ]
+      },
+      {
+        "id": "quads",
+        "name": "Quads",
+        "region": "lower",
+        "muscles": [
+          {
+            "id": "quads",
+            "name": "Quads",
+            "muscleGroupId": "quads"
+          }
+        ]
+      },
+      {
+        "id": "shoulders",
+        "name": "Shoulders",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "front-deltoids",
+            "name": "Front Deltoids",
+            "muscleGroupId": "shoulders"
+          },
+          {
+            "id": "middle-deltoids",
+            "name": "Middle Deltoids",
+            "muscleGroupId": "shoulders"
+          },
+          {
+            "id": "rear-deltoids",
+            "name": "Rear Deltoids",
+            "muscleGroupId": "shoulders"
+          },
+          {
+            "id": "rotator-cuff",
+            "name": "Rotator Cuff",
+            "muscleGroupId": "shoulders"
+          }
+        ]
+      },
+      {
+        "id": "triceps",
+        "name": "Triceps",
+        "region": "upper",
+        "muscles": [
+          {
+            "id": "triceps",
+            "name": "Triceps",
+            "muscleGroupId": "triceps"
+          }
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "90-90-hip-switch",
+        "name": "90 90 Hip Switch",
+        "type": "mobility",
+        "equipment": "bodyweight",
+        "instructions": "Sit on the floor with your knees bent and your feet flat on the floor in front of you.\nDrop both knees to one side so you end up in a 90/90 position, with both knees bent to about 90 degrees.\nSit tall and keep your torso as upright as you can.\nLift your knees and rotate them under control to the other side, ending in a 90/90 position again.\nKeep your movements slow and smooth, and use your hands for balance only if needed.\nContinue alternating sides for the desired number of reps.",
+        "notes": "The 90/90 Hip Switch builds control and mobility in hip internal and external rotation. The glutes and hip muscles guide the movement. It works well as a warm-up before squats, lunges and lower-body days.\n\nA common mistake is leaning back or pushing hard with the hands. Sit tall and move from your hips. Another is rushing, so slow down and control each switch.\n\nIf you are stiff, sit on a folded towel or pad to lift your hips, and use a smaller range. Count one switch to each side as one rep, or follow your own counting rule consistently.",
+        "primaryMuscles": [
+          "adductors",
+          "abductors",
+          "glutes",
+          "hip-flexor"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "posterior-thighs",
+          "glutes",
+          "hip-flexor"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "assisted-dip",
+        "name": "Assisted Dip",
+        "type": "strength",
+        "equipment": "machines",
+        "instructions": "Set the assistance on the machine. More assistance makes the exercise easier.\nGrip the handles, step onto the pad with your knees or feet, and push down until your arms are straight.\nKeep your chest up, your elbows close to your body and your gaze slightly forward.\nBreathe in and bend your elbows to lower yourself until your upper arms are about parallel to the floor.\nBreathe out and press back up through the handles until your arms are straight.\nRepeat for the desired number of reps.",
+        "notes": "The assisted dip builds the strength for full dips. It trains your chest, the front of your shoulders and your triceps. It is also useful when you want more reps than your body weight would normally allow.\n\nA common mistake is going too deep, which can strain the shoulders. Stop when your upper arms are about parallel to the floor. Another is flaring your elbows. Keep them close to your body.\n\nPick the assistance that lets you do your reps with good form, and lower it over time as you get stronger. Use the assisted toggle in the app when logging.",
+        "primaryMuscles": [
+          "chest",
+          "front-deltoids",
+          "triceps"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "chest",
+          "shoulders",
+          "triceps"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": true,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "assisted-pull-up",
+        "name": "Assisted Pull-Up",
+        "type": "strength",
+        "equipment": "machines",
+        "instructions": "Set the assistance on the machine. More assistance makes the exercise easier.\nGrip the bar with your palms facing away, a little wider than shoulder-width apart.\nPlace your knees or feet on the pad and let it lower until you hang with your arms extended.\nKeep your chest up and look at the bar.\nBreathe in, then pull your elbows down and back until your chin is over the bar.\nBreathe out and lower yourself with control until your arms are fully straight again.\nRepeat for the desired number of reps.",
+        "notes": "The assisted pull-up helps you build the strength for full pull-ups. It trains your lats, upper back and biceps. It is also useful when you want more reps than your body weight would normally allow.\n\nA common mistake is swinging or kicking to get up. Keep your body still and think about pulling your elbows down. Another is only going halfway. Start from straight arms each rep.\n\nUse the assistance weight that lets you do your reps with good form. Lower it over time as you get stronger. Use the assisted toggle in the app when logging.",
+        "primaryMuscles": [
+          "lats"
+        ],
+        "secondaryMuscles": [
+          "biceps",
+          "rear-deltoids",
+          "forearm-flexors"
+        ],
+        "muscleGroups": [
+          "back"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": true,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "bar-dip",
+        "name": "Bar Dip",
+        "type": "strength",
+        "equipment": "bodyweight",
+        "instructions": "Grip the parallel bars of a dip station with your palms facing inward. Press up so your arms are straight and your body is supported above the bars.\nKeep your shoulders down away from your ears and your chest slightly forward. Cross your ankles behind you if you like.\nLower your body slowly by bending your elbows until your upper arms are about parallel to the floor, or as deep as you comfortably can.\nKeep your elbows pointing back rather than flaring wide.\nPress through your hands to straighten your arms and return to the top.\nRepeat for the desired number of reps.",
+        "notes": "The bar dip is a classic upper-body exercise for the chest, triceps and front of the shoulders. For most people, bodyweight alone is enough to give a good training effect.\n\nCommon mistakes are dropping too deep, which stresses the shoulders, and swinging for momentum. Go only as deep as feels strong and controlled, and increase your volume gradually if dips are new to you.\n\nIf it is too hard, use an assisted dip machine or a band, or have a partner help. If it is too easy, add weight with a dip belt or a dumbbell held between your feet.",
+        "primaryMuscles": [
+          "chest",
+          "front-deltoids",
+          "triceps"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "chest",
+          "shoulders",
+          "triceps"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "barbell-row",
+        "name": "Barbell Row",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Stand with feet hip-width apart, with the bar over the middle of your feet. Grip the bar with an overhand grip just outside your knees.\nHinge forward at the hips (push your hips back) until your torso is roughly 45 degrees or lower, with a flat back and soft knees. Let the bar hang from straight arms.\nBrace your core, take a breath in, and pull the bar toward your lower chest or upper abs. Lead with your elbows.\nSqueeze your shoulder blades together at the top.\nLower the bar slowly back to straight arms without changing your torso angle.\nRepeat for the desired number of reps.",
+        "notes": "The barbell row builds your back, mainly your lats and the muscles between your shoulder blades, with help from your biceps and lower back. It is a staple for building overall pulling strength.\n\nCommon mistakes are standing up as you pull and bouncing the bar off your body. Keep your torso angle steady and use a weight you can pull in a strict way. A bit of body movement is fine on the last reps, but a strict form targets your back best.\n\nAn underhand grip shifts more work to your biceps. Beginners should start with an empty bar and keep the back flat and neutral. If your lower back tires before your upper back, lower the weight or try a supported row.",
+        "primaryMuscles": [
+          "lats",
+          "trapezius",
+          "rear-deltoids"
+        ],
+        "secondaryMuscles": [
+          "biceps",
+          "lower-back",
+          "forearm-flexors",
+          "rotator-cuff"
+        ],
+        "muscleGroups": [
+          "back",
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "bench-press",
+        "name": "Bench Press",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Lie on the bench with your eyes under the bar and your feet flat on the floor. Pull your shoulder blades together and down, and keep a slight arch in your upper back.\nGrip the bar a little wider than shoulder-width, wrapping your thumbs around it.\nTake a big breath, hold it and brace your core as you unrack the bar over your shoulders.\nLower the bar with control until it touches your chest near the sternum (breastbone). Keep your wrists stacked over your elbows.\nPress the bar up and slightly back to the start while exhaling. Keep your feet planted and your hips on the bench.\nTake a breath at the top and repeat for the desired number of reps, then rack the bar.",
+        "notes": "The bench press builds your chest, front delts and triceps. It is a classic upper-body strength exercise and one of the three powerlifting events. A wider grip uses the chest more, while a closer grip puts more work on the triceps.\n\nCommon mistakes are bouncing the bar off your chest and lifting your hips off the bench. Lower the bar with control and keep your glutes and shoulder blades pinned down.\n\nBeginners should start with an empty bar and add weight slowly. Always use safety arms or a spotter when lifting heavy, and do not use a thumbless grip.",
+        "primaryMuscles": [
+          "chest",
+          "front-deltoids"
+        ],
+        "secondaryMuscles": [
+          "triceps"
+        ],
+        "muscleGroups": [
+          "chest",
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "mik8olc02_zdt1lvyw",
+        "name": "Bench Press (my version)",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Lie on the bench with your eyes under the bar and your feet flat on the floor. Pull your shoulder blades together and down, and keep a slight arch in your upper back.\nGrip the bar a little wider than shoulder-width, wrapping your thumbs around it.\nTake a big breath, hold it and brace your core as you unrack the bar over your shoulders.\nLower the bar with control until it touches your chest near the sternum (breastbone). Keep your wrists stacked over your elbows.\nPress the bar up and slightly back to the start while exhaling. Keep your feet planted and your hips on the bench.\nTake a breath at the top and repeat for the desired number of reps, then rack the bar.",
+        "notes": "Close grip, 2 s pause on chest.",
+        "primaryMuscles": [
+          "chest",
+          "triceps"
+        ],
+        "secondaryMuscles": [
+          "front-deltoids"
+        ],
+        "muscleGroups": [
+          "chest",
+          "triceps"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": true,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": "bench-press",
+        "createdAt": "2025-11-20T18:00:00.000Z"
+      },
+      {
+        "id": "cat-cow",
+        "name": "Cat/Cow",
+        "type": "mobility",
+        "equipment": "bodyweight",
+        "instructions": "Start on all fours with your shoulders over your wrists and your hips over your knees. Keep your neck in line with your spine.\nFor cat, press the floor away and round your spine up toward the ceiling.\nTuck your chin toward your chest and spread your shoulder blades apart.\nFor cow, slowly let your belly sink and arch your back. Draw your shoulder blades toward each other and look slightly forward or up.\nMove smoothly between the two positions, breathing out into cat and in into cow.\nRepeat for the desired number of reps or time.",
+        "notes": "Cat/Cow is a gentle warm-up that moves the whole spine and loosens the back and shoulders. It works well before training or when you feel stiff.\n\nA common mistake is rushing. Move slowly and match each movement to your breath. Another is forcing the end range. Move only as far as feels comfortable.\n\nIf your wrists are uncomfortable, make fists or use your forearms. If your knees are sore, put a folded towel under them.",
+        "primaryMuscles": [
+          "lats",
+          "lower-back",
+          "abs",
+          "trapezius"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "back",
+          "abs"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "deadlift",
+        "name": "Deadlift",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Stand with your feet about hip-width apart and the bar over the middle of your feet. Your shins should be close to the bar.\nBend at the hips and knees and grip the bar just outside your legs. Keep your arms straight.\nPull your chest up, tighten your upper back, and keep your spine neutral, meaning flat and not rounded.\nTake a big breath and brace your core as if about to be punched.\nPush the floor away with your legs and keep the bar close to your body as you stand tall. Squeeze your glutes at the top.\nLower the bar by pushing your hips back first, then bending your knees once the bar passes them. Keep the bar close to your legs.\nReset your breath and position, and repeat for the desired number of reps.",
+        "notes": "The deadlift trains your glutes, hamstrings, back, and grip, and is one of the best exercises for overall strength. It is also one of the three lifts in powerlifting.\n\nThe most common mistake is rounding the lower back or letting the bar drift away from you. Keep your chest up, brace hard, and drag the bar close to your legs. Do not jerk the bar off the floor.\n\nIf you are new, start with a light weight or lift from blocks to learn the hip hinge, which means pushing your hips back while keeping your back flat. Add weight slowly. The sumo deadlift is a common variation, with a wide stance and hands inside your knees.",
+        "primaryMuscles": [
+          "glutes",
+          "lower-back"
+        ],
+        "secondaryMuscles": [
+          "adductors",
+          "quads",
+          "forearm-flexors",
+          "trapezius",
+          "hamstrings"
+        ],
+        "muscleGroups": [
+          "glutes",
+          "back"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "dumbbell-curl",
+        "name": "Dumbbell Curl",
+        "type": "strength",
+        "equipment": "dumbbells",
+        "instructions": "Stand tall with a dumbbell in each hand, arms hanging by your sides and palms facing forward.\nKeep your elbows close to your ribs and your shoulders relaxed.\nBend your elbows and curl the dumbbells up toward your shoulders with control.\nKeep your upper arms still. Do not let your elbows drift backward.\nSqueeze your biceps at the top, then lower the dumbbells slowly until your arms are straight again.\nRepeat for the desired number of reps.",
+        "notes": "The dumbbell curl trains your biceps, the muscles on the front of your upper arm. It is a simple way to build arm size and strength. Log the weight of one dumbbell unless you decide otherwise.\n\nThe most common mistakes are swinging your body and letting your elbows travel backward. Both take tension off the biceps. Slow down, keep your upper arms still, and stay under tension at the bottom instead of resting.\n\nBeginners should start with a light pair and pick a weight you can lift for 10 to 12 clean reps. Once that feels easy, add a little weight or a few reps.",
+        "primaryMuscles": [
+          "biceps"
+        ],
+        "secondaryMuscles": [
+          "forearm-flexors"
+        ],
+        "muscleGroups": [
+          "biceps"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "dumbbell-lateral-raise",
+        "name": "Dumbbell Lateral Raise",
+        "type": "strength",
+        "equipment": "dumbbells",
+        "instructions": "Stand tall with a dumbbell in each hand at your sides, palms facing in. Soften your knees and brace your core.\nKeep a slight bend in your elbows and hold it throughout.\nRaise the dumbbells out to your sides in a smooth arc until your upper arms are about level with the floor.\nLead with your elbows rather than your hands, and keep your wrists in line with your forearms.\nLower the dumbbells slowly back to your sides without swinging.\nRepeat for the desired number of reps.",
+        "notes": "The lateral raise targets the middle part of the shoulder, which adds width to the shoulders. It is an isolation exercise, so it works best with controlled reps.\n\nThe most common mistake is using too much weight, which leads to swinging the body and shrugging the shoulders. Keep your torso still and your shoulders down away from your ears. Do not raise above shoulder height.\n\nStart lighter than you think you need, for example 2 to 4 kg (5 to 10 lb) per hand. Increase in small steps once you can do all reps with clean form.",
+        "primaryMuscles": [
+          "middle-deltoids"
+        ],
+        "secondaryMuscles": [
+          "front-deltoids"
+        ],
+        "muscleGroups": [
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "dumbbell-row",
+        "name": "Dumbbell Row",
+        "type": "strength",
+        "equipment": "dumbbells",
+        "instructions": "Place one knee and the same-side hand on a flat bench. Keep your back flat and roughly parallel to the floor.\nHold a dumbbell in your other hand with your arm hanging straight down under your shoulder.\nInhale and row the dumbbell up toward your hip, leading with your elbow.\nSqueeze your back at the top without twisting your torso.\nLower the dumbbell with control while exhaling, letting your shoulder blade slide forward at the bottom.\nRepeat for the desired number of reps, then switch sides.",
+        "notes": "The dumbbell row trains your lats and upper back, with some work for your biceps. The long range of motion lets you really feel the working muscles.\n\nPulling the dumbbell toward your hip puts more work on your back. Pulling it closer to your shoulder shifts more work to your biceps and the muscle under them (brachialis). Common mistakes are jerking the weight up and twisting your body. Use a weight you can lift smoothly.\n\nLog the weight of the single dumbbell, and enter reps per side.",
+        "primaryMuscles": [
+          "lats",
+          "rear-deltoids",
+          "trapezius"
+        ],
+        "secondaryMuscles": [
+          "biceps",
+          "forearm-flexors",
+          "rotator-cuff"
+        ],
+        "muscleGroups": [
+          "back",
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "mik8olc01_7s9mffyc",
+        "name": "Elevação pélvica com pausa",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Pausa de 2 segundos no topo.",
+        "notes": "",
+        "primaryMuscles": [
+          "glutes"
+        ],
+        "secondaryMuscles": [
+          "hamstrings",
+          "adductors"
+        ],
+        "muscleGroups": [
+          "glutes"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": true,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-13T19:40:00.000Z"
+      },
+      {
+        "id": "hip-thrust",
+        "name": "Hip Thrust",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Sit on the floor with your upper back against the edge of a sturdy bench. Roll a barbell over your thighs until it rests across your hips, with a pad or folded towel under it.\nBend your knees and place your feet flat on the floor, about shoulder width apart. Hold the bar with both hands to keep it steady.\nBrace your abs and tuck your chin slightly. Push through your heels and drive your hips up toward the ceiling.\nStop when your hips are in line with your shoulders and knees. Your shins should be roughly vertical. Squeeze your glutes at the top.\nLower your hips with control until they are close to the floor.\nRepeat for the desired number of reps.",
+        "notes": "The hip thrust is one of the best exercises for building your glutes, the big muscles of your backside. It is used for strength, muscle growth and to help your hip power in other lifts.\n\nA common mistake is arching your lower back at the top. Keep your ribs down and tuck your chin so the movement comes from your hips. Another is placing your feet too close or too far away. Adjust them so your shins are vertical at the top.\n\nPad the bar with a folded yoga mat, a towel or a barbell pad to soften the pressure on your hips. Beginners can start with no weight or a light bar. You can also make it harder with a single leg, raised feet or a band around your knees.",
+        "primaryMuscles": [
+          "glutes"
+        ],
+        "secondaryMuscles": [
+          "adductors",
+          "quads"
+        ],
+        "muscleGroups": [
+          "glutes"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "lat-pulldown",
+        "name": "Lat Pulldown",
+        "type": "strength",
+        "equipment": "machines",
+        "instructions": "Adjust the knee pad so it sits snugly over your thighs. This stops your body from lifting off the seat.\nReach up and grip the bar with an overhand grip (palms facing away), slightly wider than shoulder-width apart.\nSit with your thighs under the pad, chest up, and eyes on the bar.\nPull the bar down toward your upper chest, leading with your elbows. Keep your torso mostly upright, with only a slight lean back.\nSqueeze your shoulder blades down and together at the bottom, when the bar is about chin to upper-chest height.\nBreathe out and slowly let the bar rise until your arms are straight, feeling a stretch in your lats.\nRepeat for the desired number of reps.",
+        "notes": "The lat pulldown trains your lats (the large muscles of your back) along with your biceps and upper back. A grip slightly wider than your shoulders gives a good range of motion and strong back activation. It is also a great way to build the strength needed for pull-ups.\n\nA common mistake is swinging your body and yanking the bar down with momentum. Lower the weight and pull smoothly. Another is pulling the bar behind your head, which strains the shoulders. Always pull to the front.\n\nStart with a weight you can control for 10 to 12 reps. For variety, try the underhand grip or a one-arm version in the app's related exercises.",
+        "primaryMuscles": [
+          "lats"
+        ],
+        "secondaryMuscles": [
+          "rear-deltoids",
+          "biceps",
+          "forearm-flexors",
+          "rotator-cuff"
+        ],
+        "muscleGroups": [
+          "back"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "leg-press",
+        "name": "Leg Press",
+        "type": "strength",
+        "equipment": "machines",
+        "instructions": "Adjust the seat so you only need to extend your legs slightly to release the safety catches. Set the safety pins so they catch the weight if you cannot lift it.\nPlace your feet on the platform about shoulder-width apart, with your toes pointing slightly outward.\nBreathe in and lower the platform by bending your knees, keeping your knees in line with your toes.\nLower as deep as you can while keeping your lower back and glutes flat against the seat.\nBreathe out and press the platform up through your whole foot until your legs are almost straight.\nDo not lock your knees hard at the top.\nRepeat for the desired number of reps.",
+        "notes": "The leg press builds your quads, glutes and inner thighs. Compared with barbell squats, it needs less balance, control and mobility, so it is a good starting point for beginners and lets you train hard more safely.\n\nA common mistake is lowering so far that your hips curl up off the seat and your lower back rounds. Stop just before that point. Another is loading too much weight and using a tiny range of motion. Prioritize form and depth over the number of plates.\n\nStart light and add weight gradually. Always set the safety pins before you begin.",
+        "primaryMuscles": [
+          "quads",
+          "glutes",
+          "adductors"
+        ],
+        "secondaryMuscles": [
+          "hamstrings"
+        ],
+        "muscleGroups": [
+          "quads",
+          "glutes",
+          "posterior-thighs"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "legs-up-the-wall",
+        "name": "Legs Up The Wall",
+        "type": "mobility",
+        "equipment": "bodyweight",
+        "instructions": "Sit sideways next to a wall with your hip close to it.\nLie back and swing your legs up the wall as you turn to face it. Rest your back and head on the floor.\nScoot your hips closer to the wall until you feel a gentle stretch in the back of your thighs. Your legs can be straight or slightly bent.\nRest your arms by your sides with palms up. Relax your shoulders, neck and face.\nBreathe slowly and calmly through your nose.\nHold for the desired time, then bend your knees and roll to one side before sitting up.",
+        "notes": "Legs Up The Wall is a relaxed hold that gently stretches the hamstrings and lets your lower back and hips unwind. It works well after training, at the end of a long day, or as a calm cool-down.\n\nThe common mistake is forcing the stretch by sitting too close to the wall. Move back a little until it feels like a mild stretch, not a strong pull. Bending your knees slightly is fine.\n\nIf your hamstrings are tight, put a folded towel under your hips or move further from the wall. Start with 2 to 5 minutes. Log the time held.",
+        "primaryMuscles": [
+          "hamstrings",
+          "glutes",
+          "lower-back"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "posterior-thighs",
+          "glutes",
+          "back"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "overhead-press",
+        "name": "Overhead Press",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Set the bar at about upper chest height in a rack. Grip it slightly wider than shoulder width with your wrists straight.\nTake a breath, brace your core, and lift the bar out of the rack so it rests on your front shoulders. Step back and set your feet about hip-width apart.\nSqueeze your glutes and keep your ribs down. Keep your legs still for a strict press.\nPress the bar straight up, moving your head back slightly so the bar travels close to your face. Exhale as you press.\nFinish with your arms straight and the bar over the middle of your feet. Push your head slightly forward under the bar.\nLower the bar with control back to your front shoulders.\nRepeat for the desired number of reps.",
+        "notes": "The overhead press builds the shoulders and triceps and is a classic test of upper-body strength. It was once an Olympic weightlifting event. You can get the bar into position from a rack or by cleaning it from the floor.\n\nA strict press keeps the legs still. If you use your legs to drive the bar, it becomes a push press. If you dip and re-bend your legs to catch the bar with straight arms, it is a jerk.\n\nA common mistake is leaning back and turning it into a standing incline press. Squeeze your glutes and keep your ribs down. Beginners can start with an empty bar or dumbbells and add small jumps in weight.",
+        "primaryMuscles": [
+          "front-deltoids"
+        ],
+        "secondaryMuscles": [
+          "triceps",
+          "middle-deltoids"
+        ],
+        "muscleGroups": [
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "plank",
+        "name": "Plank",
+        "type": "strength",
+        "equipment": "bodyweight",
+        "instructions": "Lie face down and place your forearms on the floor with your elbows directly under your shoulders.\nTuck your toes under and lift your body off the floor so you rest on your forearms and toes.\nSqueeze your abs and glutes so your body forms a straight line from your head to your heels.\nKeep your neck relaxed and look at the floor just ahead of your hands. Don't let your hips sag or rise.\nBreathe steadily and keep holding.\nHold for the desired time, then lower your knees to the floor.",
+        "notes": "The plank is a simple bodyweight hold that strengthens your abs and the muscles that keep your trunk stable. It is a great base for most other core work.\n\nThe most common mistakes are sagging hips, which strains the lower back, and piking the hips up, which makes it too easy. Squeeze your glutes and imagine pulling your elbows toward your toes. Stop the set when your form slips.\n\nBeginners can do it on their knees or with hands on a bench. To progress, hold longer, place your feet on an unstable surface, or add a weight on your back with a partner's help.",
+        "primaryMuscles": [
+          "abs"
+        ],
+        "secondaryMuscles": [
+          "obliques"
+        ],
+        "muscleGroups": [
+          "abs"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "mik8olc00_uazxjyt9",
+        "name": "Prensa unilateral (máquina vieja)",
+        "type": "strength",
+        "equipment": "machines",
+        "instructions": "Una pierna a la vez, pie alto en la plataforma.",
+        "notes": "",
+        "primaryMuscles": [
+          "quads",
+          "glutes"
+        ],
+        "secondaryMuscles": [
+          "hamstrings"
+        ],
+        "muscleGroups": [
+          "quads",
+          "glutes"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": true,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-04T20:10:00.000Z"
+      },
+      {
+        "id": "push-up",
+        "name": "Push-Up",
+        "type": "strength",
+        "equipment": "bodyweight",
+        "instructions": "Start in a high plank position with your hands slightly wider than shoulder width and your arms straight.\nMake a straight line from your head to your heels. Squeeze your glutes and brace your abs slightly.\nBreathe in and lower your body by bending your elbows. Keep them at about 45 degrees from your body.\nLower until your chest is close to the floor.\nBreathe out and push the floor away until your arms are straight.\nRepeat for the desired number of reps.",
+        "notes": "The push-up is a classic bodyweight exercise for the chest, front shoulders and triceps. It also trains your core to hold a stiff plank position. You need no equipment, so you can do it anywhere.\n\nCommon mistakes are sagging hips and flaring the elbows straight out to the sides. Squeeze your glutes and abs to keep your body in a line, and tuck your elbows slightly.\n\nIf it is too hard, put your hands on a bench or do kneeling push-ups. To make it harder, raise your feet on a box. Hands closer together shift more work to the triceps. A wider grip shifts more to the chest.",
+        "primaryMuscles": [
+          "chest",
+          "front-deltoids"
+        ],
+        "secondaryMuscles": [
+          "triceps",
+          "abs"
+        ],
+        "muscleGroups": [
+          "chest",
+          "shoulders"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "rowing-machine",
+        "name": "Rowing (Machine)",
+        "type": "cardio",
+        "equipment": "machines",
+        "instructions": "Sit on the rowing machine and strap your feet into the footrests. Hold the handle with both hands.\nStart with straight arms, an upright back and a slight lean forward from the hips, with your shins roughly vertical.\nDrive by pushing hard with your legs first, keeping your arms straight.\nAs your legs straighten, swing your torso back slightly and pull the handle to your lower chest or upper abdomen.\nTo return, straighten your arms first, then lean your torso forward, then bend your knees to slide forward.\nContinue at a steady, controlled pace for the desired distance or time.",
+        "notes": "Rowing is a full-body cardio exercise that links legs, back and arms in one rhythm. You can use it for warm-ups, intervals or longer endurance work by changing your pace and the resistance.\n\nA common mistake is pulling with the arms first or rounding the back. Remember the order: legs, then body, then arms, and the reverse on the way back. Keep your chest tall.\n\nBeginners should start with an easy pace for 5 to 10 minutes and focus on smooth technique before going faster. Log your time or distance as your app asks.",
+        "primaryMuscles": [
+          "lats",
+          "trapezius",
+          "rotator-cuff",
+          "glutes",
+          "quads",
+          "biceps",
+          "adductors",
+          "hamstrings",
+          "lower-back",
+          "rear-deltoids",
+          "forearm-flexors"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "back",
+          "shoulders",
+          "glutes",
+          "quads",
+          "biceps",
+          "posterior-thighs",
+          "forearms"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "running-deprecated-not-in-use",
+        "name": "Running (Deprecated, not in use)",
+        "type": "cardio",
+        "equipment": "other",
+        "instructions": "",
+        "notes": "",
+        "primaryMuscles": [],
+        "secondaryMuscles": [],
+        "muscleGroups": [],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": true,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "squat",
+        "name": "Squat",
+        "type": "strength",
+        "equipment": "barbells",
+        "instructions": "Set the bar in a rack at about upper-chest height. Step under it and place it across your upper back, on your upper traps or just below, with hands gripping the bar and elbows pointing down.\nTake a breath, brace your core, and stand up to unrack the bar.\nTake two or three small steps back and set your feet about shoulder-width apart, toes slightly turned out.\nKeeping your chest up and your spine neutral, bend your hips and knees together and lower down as deep as you can with good control.\nKeep your knees tracking in line with your toes and your whole foot on the floor.\nPause briefly at the bottom, then drive up through your feet, extending your hips and knees together.\nBreathe out near the top or reset your breath, then repeat for the desired number of reps. Re-rack the bar carefully when finished.",
+        "notes": "The squat is a classic lower-body exercise that builds strength and muscle in the quads, glutes and back. It is also one of the three lifts in powerlifting. Experiment with foot width, bar position (higher on the shoulders or lower on the back) and shoes (flat or raised heel) to find what feels best.\n\nCommon mistakes are letting the knees cave inward and rounding the lower back at the bottom. Push your knees out in line with your toes and only go as deep as you can keep your back neutral.\n\nBeginners should start with bodyweight or an empty bar and build up slowly. Set the safety pins in the rack just below your lowest squat depth, or use a spotter, so you can safely bail out. Variations include the front squat and box squat.",
+        "primaryMuscles": [
+          "quads",
+          "glutes",
+          "adductors",
+          "lower-back"
+        ],
+        "secondaryMuscles": [
+          "calves"
+        ],
+        "muscleGroups": [
+          "quads",
+          "glutes",
+          "posterior-thighs",
+          "back"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      },
+      {
+        "id": "triceps-pushdown-with-rope",
+        "name": "Triceps Pushdown With Rope",
+        "type": "strength",
+        "equipment": "cables",
+        "instructions": "Attach a rope to a high pulley. Stand facing the machine and grip the rope with your palms facing each other.\nPull the rope to upper-chest level. Keep your elbows bent and tucked against your sides.\nStand tall with your core braced and your chest up.\nPush the rope down until your arms are fully straight. At the bottom, spread the ends of the rope slightly apart.\nSqueeze your triceps for a moment.\nLet the rope rise with control back to the start, keeping your elbows by your sides.\nRepeat for the desired number of reps.",
+        "notes": "The rope pushdown isolates the triceps, and the rope lets your wrists move more naturally. Spreading the ends at the bottom adds a stronger squeeze.\n\nCommon mistake: leaning over and letting the elbows drift forward so the shoulders do the work. Stand tall and keep your upper arms still.\n\nStart with a light weight so you can control the full range. Try Triceps Pushdown With Bar if you want to compare handles.",
+        "primaryMuscles": [
+          "triceps"
+        ],
+        "secondaryMuscles": [],
+        "muscleGroups": [
+          "triceps"
+        ],
+        "media": {
+          "images": [],
+          "videoUrl": null
+        },
+        "isUserCreated": false,
+        "isAssisted": false,
+        "isHidden": false,
+        "derivedFromId": null,
+        "createdAt": "2025-11-01T08:00:00.000Z"
+      }
+    ],
+    "workouts": [
+      {
+        "id": "mik8olc03m_9y1uyevl",
+        "name": "Hombros (en curso)",
+        "createdFrom": null,
+        "startedAt": "2025-11-28T19:30:00.000Z",
+        "finishedAt": null,
+        "status": "in_progress",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc03n_9m9ik4rk",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03o_c048k61m",
+                "exerciseId": "overhead-press",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc03p_juo6kse3",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 20,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-28T19:35:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc03q_inj2xxlb",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 40,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": null,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": false,
+                    "completedAt": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc03a_3qg6rg6e",
+        "name": "Full body, quick",
+        "createdFrom": null,
+        "startedAt": "2025-11-28T07:00:00.000Z",
+        "finishedAt": "2025-11-28T07:40:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc03b_wojlliqq",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03c_7uvyamd2",
+                "exerciseId": "squat",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc03d_dxdmvkdu",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 80,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-28T07:05:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc03e_8zs8dtyy",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 80,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-28T07:08:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc03f_4ffwx5b6",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03g_9jq5athc",
+                "exerciseId": "bench-press",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc03h_6r5geihs",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 70,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-28T07:11:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc03i_v11cslfx",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 70,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": false,
+                    "completedAt": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc03j_83bmlbvx",
+            "groupType": "standard",
+            "order": 3,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03k_ntdr1oim",
+                "exerciseId": "assisted-dip",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc03l_1vkjqv86",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 20,
+                    "weightUnit": "kg",
+                    "loadModifier": "assisted",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-28T07:17:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc02y_kpcbx9d4",
+        "name": "Deadlift day",
+        "createdFrom": null,
+        "startedAt": "2025-11-26T18:10:00.000Z",
+        "finishedAt": "2025-11-26T19:15:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc02z_nyq1kluv",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc030_wh34j5ej",
+                "exerciseId": "deadlift",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc031_dt8321qm",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 60,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 5,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:15:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc032_ij4gkqrw",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 140,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 3,
+                    "durationSeconds": null,
+                    "targetReps": 3,
+                    "rpe": 8.5,
+                    "rir": 1.5,
+                    "restSeconds": 240,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:18:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc033_re4j8s8z",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 140,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 3,
+                    "durationSeconds": null,
+                    "targetReps": 3,
+                    "rpe": 9,
+                    "rir": null,
+                    "restSeconds": 240,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:21:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc034_r7ysplzi",
+                    "order": 4,
+                    "setType": "backoff",
+                    "weight": 120,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 6,
+                    "durationSeconds": null,
+                    "targetReps": 6,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 150,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:24:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc035_lh9588i7",
+                    "order": 5,
+                    "setType": "backoff",
+                    "weight": 120,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": null,
+                    "durationSeconds": null,
+                    "targetReps": 6,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": false,
+                    "completedAt": null
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc036_7o2z9v5t",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc037_5v697wrl",
+                "exerciseId": "dumbbell-row",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc038_5qpy15i1",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 50,
+                    "weightUnit": "lb",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:30:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc039_hex0yijp",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 50,
+                    "weightUnit": "lb",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-26T18:33:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc02q_ca5tz4pi",
+        "name": "Movilidad",
+        "createdFrom": null,
+        "startedAt": "2025-11-24T07:00:00.000Z",
+        "finishedAt": "2025-11-24T07:20:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc02r_v20lql00",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc02s_2ibwwmti",
+                "exerciseId": "cat-cow",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02t_tg88ran4",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": null,
+                    "durationSeconds": 60,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 15,
+                    "completed": true,
+                    "completedAt": "2025-11-24T07:05:00.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "mik8olc02u_2inud877",
+                "exerciseId": "90-90-hip-switch",
+                "order": 2,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02v_yfnjmpll",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": null,
+                    "durationSeconds": 90,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 15,
+                    "completed": true,
+                    "completedAt": "2025-11-24T07:08:00.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "mik8olc02w_if4rxh9z",
+                "exerciseId": "legs-up-the-wall",
+                "order": 3,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02x_gc7g86mq",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": null,
+                    "durationSeconds": 120,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-24T07:11:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc02i_z1ifby0m",
+        "name": "Bench variation",
+        "createdFrom": null,
+        "startedAt": "2025-11-21T17:30:00.000Z",
+        "finishedAt": "2025-11-21T18:20:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc02j_zzk1v0wz",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc02k_dh320cgk",
+                "exerciseId": "mik8olc02_zdt1lvyw",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02l_nfulrnsz",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 40,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-21T17:35:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc02m_hcifl74x",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 65,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 6,
+                    "durationSeconds": null,
+                    "targetReps": 6,
+                    "rpe": 8,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-21T17:38:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc02n_0swzp250",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 65,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 6,
+                    "durationSeconds": null,
+                    "targetReps": 6,
+                    "rpe": 8.5,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-21T17:41:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc02o_wpyng96g",
+                    "order": 4,
+                    "setType": "drop",
+                    "weight": 50,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 20,
+                    "completed": true,
+                    "completedAt": "2025-11-21T17:44:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc02p_3dtlse9w",
+                    "order": 5,
+                    "setType": "drop",
+                    "weight": 40,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-21T17:47:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc02e_efayhipg",
+        "name": "Easy run",
+        "createdFrom": null,
+        "startedAt": "2025-11-19T06:30:00.000Z",
+        "finishedAt": "2025-11-19T07:05:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc02f_prb1pbcp",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc02g_0zbe35d8",
+                "exerciseId": "running-deprecated-not-in-use",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02h_vivhce74",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": null,
+                    "durationSeconds": 1800,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-19T06:35:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc023_rd532j2w",
+        "name": "Circuit + conditioning",
+        "createdFrom": null,
+        "startedAt": "2025-11-17T06:50:00.000Z",
+        "finishedAt": "2025-11-17T07:30:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc024_jj38o6cz",
+            "groupType": "circuit",
+            "order": 1,
+            "config": {
+              "rounds": 2,
+              "restBetweenRoundsSeconds": 60
+            },
+            "entries": [
+              {
+                "id": "mik8olc025_1ztuwd2m",
+                "exerciseId": "push-up",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc026_15fvhyju",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": 15,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-17T06:55:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc027_dd434rz2",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-17T06:58:00.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "mik8olc028_l64xlid0",
+                "exerciseId": "plank",
+                "order": 2,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc029_rirknks2",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": null,
+                    "durationSeconds": 45,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-17T07:01:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc02a_4adssuy9",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": null,
+                    "durationSeconds": 40,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-17T07:04:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc02b_grk6qbtc",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc02c_ew3vhqvz",
+                "exerciseId": "rowing-machine",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc02d_icbhvvbx",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": null,
+                    "durationSeconds": 600,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-17T07:07:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc01u_e3go10gj",
+        "name": "Glute day",
+        "createdFrom": null,
+        "startedAt": "2025-11-14T18:00:00.000Z",
+        "finishedAt": "2025-11-14T18:50:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc01v_09vtou5u",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc01w_1hhppn7e",
+                "exerciseId": "mik8olc01_7s9mffyc",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc01x_5hu0xrgv",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 40,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-14T18:05:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01y_teury17i",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 80,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 7,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-14T18:08:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01z_9vj4mjk5",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 80,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 8,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-14T18:11:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc020_t5fry736",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc021_i9m1h1pm",
+                "exerciseId": "hip-thrust",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc022_5cs4fwl0",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 100,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 8.5,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-14T18:14:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc01g_cft720av",
+        "name": "Brazos y hombros",
+        "createdFrom": null,
+        "startedAt": "2025-11-12T17:45:00.000Z",
+        "finishedAt": "2025-11-12T18:30:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc01h_x52rrsmc",
+            "groupType": "superset",
+            "order": 1,
+            "config": {
+              "rounds": 3,
+              "restBetweenRoundsSeconds": 90
+            },
+            "entries": [
+              {
+                "id": "mik8olc01i_85ko08bu",
+                "exerciseId": "dumbbell-curl",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc01j_n6xwk2b6",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 12.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-12T17:50:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01k_wv385eox",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 12.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-12T17:53:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01l_n7x7ej1r",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 12.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 0,
+                    "completed": true,
+                    "completedAt": "2025-11-12T17:56:00.000Z"
+                  }
+                ]
+              },
+              {
+                "id": "mik8olc01m_v0jolcr2",
+                "exerciseId": "triceps-pushdown-with-rope",
+                "order": 2,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc01n_0w634vf7",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 25,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-12T17:59:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01o_ywpl3zki",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 25,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-12T18:02:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01p_pbbs62ta",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 22.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-12T18:05:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc01q_h4xnyzcr",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc01r_2iyqab7k",
+                "exerciseId": "dumbbell-lateral-raise",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc01s_l54lk4co",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 1.25,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 20,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 45,
+                    "completed": true,
+                    "completedAt": "2025-11-12T18:08:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01t_clzz9958",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 7.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 15,
+                    "durationSeconds": null,
+                    "targetReps": 15,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-12T18:11:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc015_w1810gol",
+        "name": "Push + dips",
+        "createdFrom": null,
+        "startedAt": "2025-11-10T18:20:00.000Z",
+        "finishedAt": "2025-11-10T19:20:00.000Z",
+        "status": "completed",
+        "notes": "Felt \"strong\", left knee ok\nnext time +2.5",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc016_ia05olri",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc017_g77uw3d7",
+                "exerciseId": "bar-dip",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc018_9mpwb77k",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 15,
+                    "weightUnit": "kg",
+                    "loadModifier": "added",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 8,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:25:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc019_1wyo6zft",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 15,
+                    "weightUnit": "kg",
+                    "loadModifier": "added",
+                    "reps": 7,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 9,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:28:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01a_vfjy5dms",
+                    "order": 3,
+                    "setType": "backoff",
+                    "weight": 0,
+                    "weightUnit": "kg",
+                    "loadModifier": "bodyweight",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:31:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc01b_dafhnwm6",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc01c_ip3hbb90",
+                "exerciseId": "overhead-press",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc01d_e8eydn4r",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 20,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:34:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01e_4gfzxrga",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 42.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": 2,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:37:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc01f_9v6me7d0",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 42.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": 1,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-10T18:40:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc0u_jw3uhm3o",
+        "name": "Treino de costas 💪",
+        "createdFrom": null,
+        "startedAt": "2025-11-07T07:15:00.000Z",
+        "finishedAt": "2025-11-07T08:10:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc0v_qf0bbhot",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc0w_pdonu8z3",
+                "exerciseId": "assisted-pull-up",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc0x_4aqq0ojy",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 25,
+                    "weightUnit": "kg",
+                    "loadModifier": "assisted",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-07T07:20:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0y_o457gi6k",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 25,
+                    "weightUnit": "kg",
+                    "loadModifier": "assisted",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-07T07:23:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0z_brhkdorf",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 20,
+                    "weightUnit": "kg",
+                    "loadModifier": "assisted",
+                    "reps": 6,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 9,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-07T07:26:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc010_eav09g2l",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc011_hbp42fgg",
+                "exerciseId": "lat-pulldown",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc012_g0j8wkxc",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 55,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-07T07:29:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc013_pket4y8m",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 55,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 9,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-07T07:32:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc014_rgnv03d6",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 55,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": null,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": false,
+                    "completedAt": null
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc0f_9ex0m5i2",
+        "name": "Día de pierna, versión 2",
+        "createdFrom": null,
+        "startedAt": "2025-11-05T18:00:00.000Z",
+        "finishedAt": "2025-11-05T19:15:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc0g_74fz9ylr",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc0h_jmtunlo0",
+                "exerciseId": "squat",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc0i_ijigjjb0",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 60,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 5,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:05:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0j_x89vmho5",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 102.75,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 5,
+                    "durationSeconds": null,
+                    "targetReps": 5,
+                    "rpe": 8.5,
+                    "rir": 1.5,
+                    "restSeconds": 180,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:08:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0k_9j02dprn",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 102.75,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 5,
+                    "durationSeconds": null,
+                    "targetReps": 5,
+                    "rpe": 9,
+                    "rir": 1,
+                    "restSeconds": 180,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:11:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc0l_tres8wkq",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc0m_cu115ty1",
+                "exerciseId": "mik8olc00_uazxjyt9",
+                "order": 1,
+                "notes": "Asiento en 4, pin 7",
+                "sets": [
+                  {
+                    "id": "mik8olc0n_yictsywo",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 45,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:14:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0o_pnpmp9pq",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 45,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 11,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:17:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0p_w494ksvn",
+                    "order": 3,
+                    "setType": "drop",
+                    "weight": 30,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 30,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:20:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc0q_3whmqy2v",
+            "groupType": "standard",
+            "order": 3,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc0r_yxwum35i",
+                "exerciseId": "leg-press",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc0s_crflfs7x",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 300,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 8,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:23:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0t_3h1bbmj2",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 300,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 9.5,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-05T18:26:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc03_0q8qeak9",
+        "name": "Upper; heavy",
+        "createdFrom": null,
+        "startedAt": "2025-11-03T17:30:00.000Z",
+        "finishedAt": "2025-11-03T18:40:00.000Z",
+        "status": "completed",
+        "notes": "",
+        "exerciseGroups": [
+          {
+            "id": "mik8olc04_swl9s6x0",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc05_316xsoq0",
+                "exerciseId": "bench-press",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc06_p5pu6dw3",
+                    "order": 1,
+                    "setType": "warmup",
+                    "weight": 40,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": null,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 60,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:35:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc07_u6rl76gn",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 72.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 8,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 8,
+                    "rir": 2,
+                    "restSeconds": 150,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:38:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc08_dj2u8dbn",
+                    "order": 3,
+                    "setType": "working",
+                    "weight": 72.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 7,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 9,
+                    "rir": 1,
+                    "restSeconds": 150,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:41:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc09_vrommxbl",
+                    "order": 4,
+                    "setType": "failure",
+                    "weight": 72.5,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 5,
+                    "durationSeconds": null,
+                    "targetReps": 8,
+                    "rpe": 10,
+                    "rir": 0,
+                    "restSeconds": 180,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:44:00.000Z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mik8olc0a_7lh0w80m",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc0b_eo4uj5hz",
+                "exerciseId": "barbell-row",
+                "order": 1,
+                "notes": "",
+                "sets": [
+                  {
+                    "id": "mik8olc0c_6jcqk3cd",
+                    "order": 1,
+                    "setType": "working",
+                    "weight": 60,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 7.5,
+                    "rir": 3,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:47:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0d_dmw6htz2",
+                    "order": 2,
+                    "setType": "working",
+                    "weight": 60,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 10,
+                    "durationSeconds": null,
+                    "targetReps": 10,
+                    "rpe": 8,
+                    "rir": null,
+                    "restSeconds": 120,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:50:00.000Z"
+                  },
+                  {
+                    "id": "mik8olc0e_lla8m11i",
+                    "order": 3,
+                    "setType": "backoff",
+                    "weight": 50,
+                    "weightUnit": "kg",
+                    "loadModifier": "total",
+                    "reps": 12,
+                    "durationSeconds": null,
+                    "targetReps": 12,
+                    "rpe": null,
+                    "rir": null,
+                    "restSeconds": 90,
+                    "completed": true,
+                    "completedAt": "2025-11-03T17:53:00.000Z"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "templates": [
+      {
+        "id": "mik8olc043_2lfy1w8n",
+        "name": "Brazos y hombros",
+        "description": "Created from workout on 2025-11-12",
+        "tags": [],
+        "createdAt": "2025-11-12T18:40:00.000Z",
+        "updatedAt": "2025-11-12T18:40:00.000Z",
+        "source": {
+          "type": "user",
+          "author": null,
+          "originalId": null,
+          "importedAt": null
+        },
+        "exerciseGroups": [
+          {
+            "id": "mik8olc03y_ecrfb0mf",
+            "groupType": "superset",
+            "order": 1,
+            "config": {
+              "rounds": 3,
+              "restBetweenRoundsSeconds": 90
+            },
+            "entries": [
+              {
+                "id": "mik8olc03z_hnjlp093",
+                "exerciseId": "dumbbell-curl",
+                "order": 1,
+                "notes": "",
+                "setDefaults": {
+                  "warmupSets": 0,
+                  "workingSets": 3,
+                  "targetReps": 10,
+                  "restSeconds": 0,
+                  "weightUnit": "kg"
+                }
+              },
+              {
+                "id": "mik8olc040_77h0u6uy",
+                "exerciseId": "triceps-pushdown-with-rope",
+                "order": 2,
+                "notes": "",
+                "setDefaults": {
+                  "warmupSets": 0,
+                  "workingSets": 3,
+                  "targetReps": 12,
+                  "restSeconds": 90,
+                  "weightUnit": "kg"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mik8olc041_a3kya8h6",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc042_0r7y8c9n",
+                "exerciseId": "dumbbell-lateral-raise",
+                "order": 1,
+                "notes": "",
+                "setDefaults": {
+                  "warmupSets": 1,
+                  "workingSets": 1,
+                  "targetReps": 15,
+                  "restSeconds": 60,
+                  "weightUnit": "kg"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "mik8olc03x_s7kn1ed4",
+        "name": "Pierna, plantilla",
+        "description": "Created from workout on 2025-11-05",
+        "tags": [],
+        "createdAt": "2025-11-05T19:20:00.000Z",
+        "updatedAt": "2025-11-05T19:20:00.000Z",
+        "source": {
+          "type": "user",
+          "author": null,
+          "originalId": null,
+          "importedAt": null
+        },
+        "exerciseGroups": [
+          {
+            "id": "mik8olc03r_c0y1v7z0",
+            "groupType": "standard",
+            "order": 1,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03s_x78nkzel",
+                "exerciseId": "squat",
+                "order": 1,
+                "notes": "",
+                "setDefaults": {
+                  "warmupSets": 1,
+                  "workingSets": 2,
+                  "targetReps": 5,
+                  "restSeconds": 180,
+                  "weightUnit": "kg"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mik8olc03t_ayj279r4",
+            "groupType": "standard",
+            "order": 2,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03u_ioc5b7m8",
+                "exerciseId": "mik8olc00_uazxjyt9",
+                "order": 1,
+                "notes": "Asiento en 4, pin 7",
+                "setDefaults": {
+                  "warmupSets": 0,
+                  "workingSets": 2,
+                  "targetReps": 12,
+                  "restSeconds": 120,
+                  "weightUnit": "kg"
+                }
+              }
+            ]
+          },
+          {
+            "id": "mik8olc03v_hkasp96s",
+            "groupType": "standard",
+            "order": 3,
+            "config": {},
+            "entries": [
+              {
+                "id": "mik8olc03w_ijrqb1dm",
+                "exerciseId": "leg-press",
+                "order": 1,
+                "notes": "",
+                "setDefaults": {
+                  "warmupSets": 0,
+                  "workingSets": 2,
+                  "targetReps": 10,
+                  "restSeconds": 120,
+                  "weightUnit": "kg"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

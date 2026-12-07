@@ -1,0 +1,8 @@
+# Files the cloud build doesn't need (the app bundles assets/seed/, not data/)
+node_modules/
+.expo/
+dist/
+data/
+fixtures/
+docs/
+*.db
