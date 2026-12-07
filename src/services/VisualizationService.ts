@@ -175,29 +175,39 @@ export class VisualizationService {
       heaviest_weight: number;
       workout_count: number;
     }>(`
+      WITH per_workout AS (
+        SELECT
+          DATE(w.started_at) as day,
+          COUNT(s.id) as set_count,
+          COALESCE(SUM(${volumeCaseSql(policy)}), 0) as volume,
+          -- Once per workout: summing this per set row multiplied it by the set count.
+          (julianday(w.finished_at) - julianday(w.started_at)) * 1440 as duration,
+          COALESCE(SUM(s.reps), 0) as total_reps,
+          COALESCE(MAX(${effectiveWeightCaseSql(policy)}), 0) as heaviest_weight
+        FROM sets s
+        JOIN exercise_entries ee ON ee.id = s.entry_id
+        JOIN exercise_groups eg ON eg.id = ee.group_id
+        JOIN workouts w ON w.id = eg.workout_id
+        ${grouping !== "full_body" ? `
+          JOIN exercise_muscles em ON em.exercise_id = ee.exercise_id
+          JOIN muscles m ON m.id = em.muscle_id
+        ` : ""}
+        WHERE w.status = 'completed'
+          AND w.started_at >= ? AND w.started_at <= ?
+          AND s.completed = 1
+          ${warmupFilterSql(policy)}
+          ${muscleFilter}
+        GROUP BY w.id
+      )
       SELECT
-        DATE(w.started_at) as day,
-        COUNT(s.id) as set_count,
-        COALESCE(SUM(${volumeCaseSql(policy)}), 0) as volume,
-        COALESCE(SUM(
-          (julianday(w.finished_at) - julianday(w.started_at)) * 1440
-        ), 0) as duration,
-        COALESCE(SUM(s.reps), 0) as total_reps,
-        COALESCE(MAX(${effectiveWeightCaseSql(policy)}), 0) as heaviest_weight,
-        COUNT(DISTINCT w.id) as workout_count
-      FROM sets s
-      JOIN exercise_entries ee ON ee.id = s.entry_id
-      JOIN exercise_groups eg ON eg.id = ee.group_id
-      JOIN workouts w ON w.id = eg.workout_id
-      ${grouping !== "full_body" ? `
-        JOIN exercise_muscles em ON em.exercise_id = ee.exercise_id
-        JOIN muscles m ON m.id = em.muscle_id
-      ` : ""}
-      WHERE w.status = 'completed'
-        AND w.started_at >= ? AND w.started_at <= ?
-        AND s.completed = 1
-        ${warmupFilterSql(policy)}
-        ${muscleFilter}
+        day,
+        SUM(set_count) as set_count,
+        SUM(volume) as volume,
+        COALESCE(SUM(duration), 0) as duration,
+        SUM(total_reps) as total_reps,
+        MAX(heaviest_weight) as heaviest_weight,
+        COUNT(*) as workout_count
+      FROM per_workout
       GROUP BY day
       ORDER BY day
     `, params);

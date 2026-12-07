@@ -180,6 +180,13 @@ async function main() {
     const setsA = (await dl.visualization.getVolumeOverTime(RANGE, "full_body", undefined, POLICY_A))[0].series[0]?.sets;
     const setsB = (await dl.visualization.getVolumeOverTime(RANGE, "full_body", undefined, POLICY_B))[0].series[0]?.sets;
     check("set counts exclude/include warmup", [setsA, setsB], [5, 6]);
+
+    // Duration counts each workout once, however many sets it has.
+    await db.runAsync("UPDATE workouts SET started_at = ?, finished_at = ? WHERE id = ?",
+      ["2030-03-04T10:00:00.000Z", "2030-03-04T10:45:00.000Z", w.id]);
+    const day = (await dl.visualization.getVolumeOverTime(RANGE, "full_body", undefined, POLICY_A))[0]
+      .series.find(p => p.date === "2030-03-04");
+    check("duration once per workout", [day?.durationMinutes, day?.workoutCount, day?.sets], [45, 1, 5]);
   }
 
   // ── 6. startFromTemplate assisted default ─────────────────────
